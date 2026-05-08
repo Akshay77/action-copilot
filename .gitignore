@@ -38,4 +38,7 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
-next-env.d.ts
+
+# Local agent/editor hints (don’t publish)
+AGENTS.md
+CLAUDE.md
